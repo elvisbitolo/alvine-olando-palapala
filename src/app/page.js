@@ -113,10 +113,10 @@ export default function Home() {
               <div className={styles.heroPortraitFrame} aria-hidden="true" />
               <Image
                 className={styles.portraitImg}
-                src="https://nairobiassembly.go.ke/ncca/wp-content/uploads/2018/02/Hon-Palapala.jpg"
+                src="/images/alvine-olando.jpeg"
                 alt="Portrait of Hon. Alvin Olando Palapala"
-                width={940}
-                height={1240}
+                width={2048}
+                height={2043}
                 priority
               />
               <div className={styles.portraitCaption}>
