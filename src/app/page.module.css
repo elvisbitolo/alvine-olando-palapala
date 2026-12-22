@@ -13,9 +13,9 @@
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(12, 26, 40, 0.96);
+  background: rgba(24, 24, 24, 0.96);
   backdrop-filter: blur(8px);
-  border-bottom: 1px solid rgba(201, 162, 74, 0.25);
+  border-bottom: 1px solid rgba(243, 111, 33, 0.25);
 }
 .headerInner {
   min-height: 78px;
@@ -96,7 +96,7 @@
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(12,26,40,0.92) 0%, rgba(12,26,40,0.78) 42%, rgba(12,26,40,0.35) 100%),
+    linear-gradient(90deg, rgba(24,24,24,0.92) 0%, rgba(24,24,24,0.78) 42%, rgba(24,24,24,0.35) 100%),
     url('https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat;
 }
 .heroInner {
@@ -146,7 +146,7 @@
   align-items: center;
   gap: 10px;
   padding: 10px 16px;
-  border: 1px solid rgba(201, 162, 74, 0.45);
+  border: 1px solid rgba(243, 111, 33, 0.45);
   background: rgba(255,255,255,0.04);
   color: #f3e7c2;
   font-size: 13px;
@@ -159,7 +159,7 @@
   height: 10px;
   border-radius: 50%;
   background: #f28c28;
-  box-shadow: 0 0 0 4px rgba(242, 140, 40, 0.16);
+  box-shadow: 0 0 0 4px rgba(243, 111, 33, 0.16);
   flex-shrink: 0;
 }
 .heroLead {
@@ -213,7 +213,7 @@
   right: 0;
   width: calc(100% - 40px);
   height: calc(100% - 40px);
-  border: 1px solid rgba(201, 162, 74, 0.45);
+  border: 1px solid rgba(243, 111, 33, 0.45);
 }
 .portraitImg {
   position: relative;
@@ -252,7 +252,7 @@
 }
 .portraitParty {
   margin-top: 8px;
-  color: #a86a12 !important;
+  color: #d95b16 !important;
 }
 
 /* Trust strip */
@@ -298,7 +298,7 @@
   font-weight: 700;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: #a8832e;
+  color: #d95b16;
   margin-bottom: 18px;
 }
 .sectionEyebrow::before {
@@ -378,7 +378,7 @@
 }
 .sigText strong { display: block; color: var(--navy); font-size: 16px; }
 .sigText span { display: block; color: var(--muted); font-size: 14px; }
-.sigParty { color: #a86a12 !important; font-weight: 600; margin-top: 4px; }
+.sigParty { color: #d95b16 !important; font-weight: 600; margin-top: 4px; }
 
 /* Priorities */
 .prioritiesGrid {
@@ -395,7 +395,7 @@
 }
 .priorityCard:hover {
   transform: translateY(-3px);
-  box-shadow: 0 16px 36px rgba(18,38,58,0.06);
+  box-shadow: 0 16px 36px rgba(24,24,24,0.06);
 }
 .priorityNum {
   font-family: var(--font-display), Georgia, serif;
@@ -432,7 +432,7 @@
   left: 28px;
   right: 28px;
   bottom: 28px;
-  background: rgba(12,26,40,0.84);
+  background: rgba(24,24,24,0.84);
   color: #fff;
   padding: 28px;
   border-left: 3px solid var(--gold);
@@ -450,7 +450,7 @@
 .tYear {
   font-family: var(--font-display), Georgia, serif;
   font-size: 24px;
-  color: #a8832e;
+  color: #d95b16;
   line-height: 1.2;
 }
 .tContent h3 { margin: 0 0 8px; font-size: 20px; color: var(--navy); }
@@ -482,13 +482,13 @@
   color: #aebbc5;
   font-weight: 700;
 }
-.wardHome { border-color: rgba(201,162,74,0.6); background: rgba(201,162,74,0.08); }
+.wardHome { border-color: rgba(243,111,33,0.6); background: rgba(243,111,33,0.08); }
 .wardHome .wardLabel { color: var(--gold-soft); }
 
 /* CTA */
 .ctaBand {
   padding: 72px 0;
-  background: linear-gradient(135deg, #c9a24a 0%, #deb968 100%);
+  background: linear-gradient(135deg, #f36f21 0%, #ff9a52 100%);
   color: var(--navy-deep);
 }
 .ctaInner {
@@ -517,14 +517,14 @@
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  border-bottom: 1px solid rgba(12, 26, 40, 0.35);
+  border-bottom: 1px solid rgba(24, 24, 24, 0.35);
   padding-bottom: 3px;
 }
 .ctaTextLink:hover {
   border-bottom-color: var(--navy-deep);
 }
 .btnDark { background: var(--navy-deep); color: #fff; }
-.btnDark:hover { background: #1c3650; }
+.btnDark:hover { background: #303030; }
 
 /* Footer */
 .footer {
@@ -578,10 +578,20 @@
   .wardsGrid { grid-template-columns: repeat(3, 1fr); }
 }
 @media (max-width: 760px) {
-  .nav { display: none; }
+  .headerInner { flex-wrap: wrap; gap: 12px; padding-top: 12px; }
+  .nav {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: flex-start;
+    gap: 10px 18px;
+    padding: 0 0 14px;
+    font-size: 11px;
+  }
+  .navCta { margin-left: 0; padding: 8px 12px; }
   .heroBg {
     background:
-      linear-gradient(180deg, rgba(12,26,40,0.72) 0%, rgba(12,26,40,0.88) 55%, rgba(12,26,40,0.96) 100%),
+      linear-gradient(180deg, rgba(24,24,24,0.72) 0%, rgba(24,24,24,0.88) 55%, rgba(24,24,24,0.96) 100%),
       url('https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
   }
   .heroCopy { padding: 36px 0 24px; }
@@ -623,7 +633,7 @@
   overflow: hidden;
   background: var(--paper);
   border: 1px solid var(--line);
-  box-shadow: 0 16px 42px rgba(18, 38, 58, 0.07);
+  box-shadow: 0 16px 42px rgba(24, 24, 24, 0.07);
 }
 .communityPhoto {
   display: block;
@@ -647,7 +657,7 @@
 .communityKicker {
   display: block;
   margin-bottom: 10px;
-  color: #a8832e;
+  color: #d95b16;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.18em;
@@ -675,4 +685,14 @@
   .communityPhotoWide { height: auto; aspect-ratio: 3 / 2; }
   .communityPhotoPortrait { height: auto; aspect-ratio: 4 / 5; object-position: center 24%; }
   .communityCaption { padding: 22px 22px 25px; }
+}
+
+
+/* Visible keyboard focus */
+.nav a:focus-visible,
+.brand:focus-visible,
+.btn:focus-visible,
+.footer a:focus-visible {
+  outline: 3px solid #ff9a52;
+  outline-offset: 4px;
 }

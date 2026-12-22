@@ -64,7 +64,7 @@ export default function Home() {
             <div className={styles.brandMark}>AOP</div>
             <div>
               <span className={styles.brandName}>Alvin Olando Palapala</span>
-              <span className={styles.brandSub}>For Westlands</span>
+              <span className={styles.brandSub}>For Westlands · ODM</span>
             </div>
           </a>
           <nav className={styles.nav} aria-label="Primary">
@@ -360,7 +360,7 @@ export default function Home() {
                 <div className={styles.brandMark}>AOP</div>
                 <div>
                   <span className={styles.brandName}>Alvin Olando Palapala</span>
-                  <span className={styles.brandSub}>For Westlands</span>
+                  <span className={styles.brandSub}>For Westlands · ODM</span>
                 </div>
               </a>
               <p>
