@@ -1,6 +1,13 @@
 import Image from "next/image";
 import styles from "./page.module.css";
 
+const contact = {
+  email: "olandoalvin200@gmail.com",
+  phone: "0797 910782",
+  phoneHref: "tel:+254797910782",
+  instagram: "https://www.instagram.com/honalvinolandopalapala/",
+};
+
 const priorities = [
   {
     num: "01",
@@ -288,12 +295,18 @@ export default function Home() {
                 Westlands. Reach out, share your voice, and get involved.
               </p>
             </div>
-            <div>
+            <div className={styles.ctaActions}>
               <a
                 className={`${styles.btn} ${styles.btnDark}`}
-                href="mailto:Alvin.Palapala@nairobiassembly.go.ke"
+                href={`mailto:${contact.email}`}
               >
-                Contact the Office
+                Contact Palapala
+              </a>
+              <a
+                className={styles.ctaTextLink}
+                href={contact.phoneHref}
+              >
+                Call {contact.phone}
               </a>
             </div>
           </div>
@@ -338,14 +351,24 @@ export default function Home() {
                     Election Record
                   </a>
                 </li>
+                <li>
+                  <a href={contact.instagram} target="_blank" rel="noopener noreferrer">
+                    Instagram
+                  </a>
+                </li>
               </ul>
             </div>
             <div className={`${styles.footerCol} ${styles.footerContact}`}>
               <h4>Contact</h4>
-              <p>Nairobi City County Assembly<br />City Hall, Nairobi</p>
               <p>
-                <a href="mailto:Alvin.Palapala@nairobiassembly.go.ke">
-                  Alvin.Palapala@nairobiassembly.go.ke
+                <a href={`mailto:${contact.email}`}>{contact.email}</a>
+              </p>
+              <p>
+                <a href={contact.phoneHref}>{contact.phone}</a>
+              </p>
+              <p>
+                <a href={contact.instagram} target="_blank" rel="noopener noreferrer">
+                  @honalvinolandopalapala
                 </a>
               </p>
               <p className={styles.footerWard}>Kitisuru Ward &bull; Westlands Constituency</p>

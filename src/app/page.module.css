@@ -504,6 +504,25 @@
   line-height: 1.15;
 }
 .ctaInner p { margin: 10px 0 0; font-size: 18px; color: #2f3b33; max-width: 640px; }
+.ctaActions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  flex-shrink: 0;
+}
+.ctaTextLink {
+  color: var(--navy-deep);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-bottom: 1px solid rgba(12, 26, 40, 0.35);
+  padding-bottom: 3px;
+}
+.ctaTextLink:hover {
+  border-bottom-color: var(--navy-deep);
+}
 .btnDark { background: var(--navy-deep); color: #fff; }
 .btnDark:hover { background: #1c3650; }
 

@@ -99,6 +99,16 @@ The current site uses public-source imagery:
 
 Replace remote images with locally hosted campaign photography before launch when approved assets are available.
 
+## Contact Details
+
+The homepage and footer currently display the campaign contact details supplied for the profile:
+
+- Email: `olandoalvin200@gmail.com`
+- Phone: `0797 910782`
+- Instagram: [`@honalvinolandopalapala`](https://www.instagram.com/honalvinolandopalapala/)
+
+These appear in the call-to-action and footer sections, with email using a `mailto:` link, phone using a `tel:` link, and Instagram opening in a new tab.
+
 ## Content Note
 
 Biographical information, election history, party affiliation, and political aspiration were compiled from publicly available sources. Review and approve all wording, imagery, contact details, and legal disclaimers before public campaign use.
