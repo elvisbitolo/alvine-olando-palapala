@@ -1,6 +1,11 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
+  images: {
+    remotePatterns: [
+      { protocol: "https", hostname: "nairobiassembly.go.ke" },
+      { protocol: "https", hostname: "images.unsplash.com" },
+    ],
+  },
   experimental: {
     agentFeedback: true,
   },
