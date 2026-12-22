@@ -69,6 +69,7 @@ export default function Home() {
           </a>
           <nav className={styles.nav} aria-label="Primary">
             <a href="#about">About</a>
+            <a href="#community">Community</a>
             <a href="#priorities">Priorities</a>
             <a href="#record">Record</a>
             <a href="#westlands">Westlands</a>
@@ -189,6 +190,52 @@ export default function Home() {
                   <span className={styles.sigParty}>Orange Democratic Movement (ODM)</span>
                 </div>
               </div>
+            </div>
+          </div>
+        </section>
+
+
+        <section className={`${styles.section} ${styles.communitySection}`} id="community">
+          <div className={styles.container}>
+            <div className={`${styles.sectionHead} ${styles.centered}`}>
+              <p className={styles.sectionEyebrow}>Community &amp; Campaign</p>
+              <h2>Leadership Is About People.</h2>
+              <p>
+                Meaningful engagement starts with listening, showing up, and building
+                relationships with the people and communities that make Westlands home.
+              </p>
+            </div>
+            <div className={styles.communityGrid}>
+              <article className={styles.communityCard}>
+                <Image
+                  className={`${styles.communityPhoto} ${styles.communityPhotoWide}`}
+                  src="/images/community-engagement.webp"
+                  alt="Alvin Olando Palapala meeting and engaging with community members outdoors"
+                  width={360}
+                  height={240}
+                  sizes="(max-width: 760px) 100vw, 58vw"
+                />
+                <div className={styles.communityCaption}>
+                  <span className={styles.communityKicker}>Community Engagement</span>
+                  <h3>Present in the Community.</h3>
+                  <p>Listening, connecting, and engaging with residents.</p>
+                </div>
+              </article>
+              <article className={styles.communityCard}>
+                <Image
+                  className={`${styles.communityPhoto} ${styles.communityPhotoPortrait}`}
+                  src="/images/campaign-support.webp"
+                  alt="Portrait of Alvin Olando Palapala's wife"
+                  width={320}
+                  height={480}
+                  sizes="(max-width: 760px) 100vw, 42vw"
+                />
+                <div className={styles.communityCaption}>
+                  <span className={styles.communityKicker}>Campaign Support</span>
+                  <h3>Support Along the Journey.</h3>
+                  <p>His wife, accompanying and supporting him throughout the campaign.</p>
+                </div>
+              </article>
             </div>
           </div>
         </section>
@@ -325,6 +372,7 @@ export default function Home() {
               <h4>Quick Links</h4>
               <ul className={styles.footerLinks}>
                 <li><a href="#about">About</a></li>
+                <li><a href="#community">Community &amp; Campaign</a></li>
                 <li><a href="#priorities">Priorities</a></li>
                 <li><a href="#record">Public Record</a></li>
                 <li><a href="#westlands">Westlands</a></li>
