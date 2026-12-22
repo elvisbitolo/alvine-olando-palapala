@@ -38,6 +38,9 @@ mp/
 │       ├── layout.js             # Root layout, fonts, metadata
 │       ├── page.js               # Homepage content
 │       └── page.module.css       # Page-specific premium styling
+├── public/
+│   └── images/
+│       └── alvine-olando.jpeg    # Hero portrait supplied for the campaign
 ├── next.config.mjs               # Image remote patterns and Next.js options
 ├── package.json
 └── README.md
@@ -92,12 +95,13 @@ For Vercel:
 
 ## Image Sources
 
-The current site uses public-source imagery:
+The current site uses the supplied local campaign portrait and public-source supporting imagery:
 
-- Official portrait: Nairobi City County Assembly
+- Hero portrait: `public/images/alvine-olando.jpeg`
+- Favicon/app icons: generated from the previously supplied official portrait
 - Supporting photography: Unsplash
 
-Replace remote images with locally hosted campaign photography before launch when approved assets are available.
+Replace remaining remote supporting images with locally hosted campaign photography before launch when approved assets are available.
 
 ## Contact Details
 
