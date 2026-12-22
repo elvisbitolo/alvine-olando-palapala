@@ -83,6 +83,10 @@ export default function Home() {
                 <br />
                 <span>A New Chapter for Westlands.</span>
               </h1>
+              <p className={styles.partyBadge}>
+                <span className={styles.partyDot} aria-hidden="true" />
+                Orange Democratic Movement (ODM)
+              </p>
               <p className={styles.heroLead}>
                 Hon. Alvin Olando Palapala is the serving Member of County Assembly for
                 Kitisuru Ward and an aspiring Member of Parliament for Westlands
@@ -111,6 +115,7 @@ export default function Home() {
               <div className={styles.portraitCaption}>
                 <strong>Hon. Alvin Olando</strong>
                 <span>MCA, Kitisuru Ward</span>
+                <span className={styles.portraitParty}>ODM Party</span>
               </div>
             </div>
           </div>
@@ -131,8 +136,8 @@ export default function Home() {
               <div className={styles.trustLabel}>Westlands Wards</div>
             </div>
             <div className={styles.trustItem}>
-              <div className={styles.trustValue}>2027</div>
-              <div className={styles.trustLabel}>MP Aspiration</div>
+              <div className={styles.trustValue}>ODM</div>
+              <div className={styles.trustLabel}>Party</div>
             </div>
           </div>
         </div>
@@ -176,6 +181,7 @@ export default function Home() {
                 <div className={styles.sigText}>
                   <strong>Hon. Alvin Olando Palapala</strong>
                   <span>MCA, Kitisuru Ward &bull; Westlands, Nairobi</span>
+                  <span className={styles.sigParty}>Orange Democratic Movement (ODM)</span>
                 </div>
               </div>
             </div>
