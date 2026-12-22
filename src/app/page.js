@@ -3,8 +3,6 @@ import styles from "./page.module.css";
 
 const contact = {
   email: "olandoalvin200@gmail.com",
-  phone: "0797 910782",
-  phoneHref: "tel:+254797910782",
   instagram: "https://www.instagram.com/honalvinolandopalapala/",
 };
 
@@ -302,12 +300,6 @@ export default function Home() {
               >
                 Contact Palapala
               </a>
-              <a
-                className={styles.ctaTextLink}
-                href={contact.phoneHref}
-              >
-                Call {contact.phone}
-              </a>
             </div>
           </div>
         </section>
@@ -362,9 +354,6 @@ export default function Home() {
               <h4>Contact</h4>
               <p>
                 <a href={`mailto:${contact.email}`}>{contact.email}</a>
-              </p>
-              <p>
-                <a href={contact.phoneHref}>{contact.phone}</a>
               </p>
               <p>
                 <a href={contact.instagram} target="_blank" rel="noopener noreferrer">
